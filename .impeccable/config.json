@@ -1,0 +1,53 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "organic-clip-path",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-16T13:45:42.535Z",
+        "reason": "Claude decided: torn-paper and heart-frame shapes deliberately mimic the scrapbook inspo; no raster cut-out assets exist in this project"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-16T13:49:44.340Z",
+        "reason": "Claude decided: lightbox <img> src is set by JS on click; not shipped empty"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-16T13:49:45.087Z",
+        "reason": "Claude decided: decorative floating hearts, non-content, disabled under prefers-reduced-motion"
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-16T13:49:45.783Z",
+        "reason": "Claude decided: soft glow behind heart photo frame mirrors the user's scrapbook inspo"
+      },
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-16T15:43:29.737Z",
+        "reason": "Claude decided: romantic editorial scrapbook register for a personal birthday letter, not a startup landing page"
+      }
+    ]
+  }
+}
